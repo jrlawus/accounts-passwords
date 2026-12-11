@@ -1,9 +1,9 @@
 <p align="center">
-<img src="https://i.imgur.com/Ua7udoS.png" alt="Traffic Examination"/>
+<img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
 </p>
 
-<h1>Network Security Groups (NSGs) and Inspecting Traffic Between Azure Virtual Machines</h1>
-In this tutorial, we observe various network traffic to and from Azure Virtual Machines with Wireshark as well as experiment with Network Security Groups. <br />
+<h1>Enabling and Unlocking Accounts and Resetting Passwords (Azure)</h1>
+This tutorial outlines the implementation of enabling & unlocking accounts and resetting passwords in Active Directory within Azure Virtual Machines.<br />
 
 
 <h2>Video Demonstration</h2>
