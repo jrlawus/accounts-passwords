@@ -33,7 +33,30 @@ This tutorial outlines the implementation of enabling & unlocking accounts and r
 <h2>Actions and Observations</h2>
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Dealing with Account Lockouts
+Get logged into dc-1
+Pick a random user account you created previously
+Attempt to log in with it 10 times with a bad password
+
+Configure Group Policy to Lockout the account after 5 attempts:
+How To Configure Account Lockout Threshold in Group Policy
+
+Attempt to log in with it 6 times with a bad password
+
+Observe that the account has been locked out within Active Directory
+Unlock the account
+Reset the password
+Attempt to login with it
+
+Enabling and Disabling Accounts
+Disable the same account in Active Directory
+Attempt to login with it, observe the error message
+Re-enable the account and attempt to login with it.
+
+Observing Logs
+Observe the logs in the Domain Controller
+Observe the logs on the client Machine
+
 </p>
 <p>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
